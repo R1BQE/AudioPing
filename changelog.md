@@ -1,1 +1,7 @@
-Use this file to explain what has changed in your add-on since the previous release. This will be included automatically in the release description when used with GitHub actions.
+# Changelog
+
+## 0.1.0
+
+- Initial AudioPing add-on implementation.
+- Added background low-level audio ping service.
+- Added NVDA settings panel for enabling the add-on, signal level, and ping interval.
